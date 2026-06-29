@@ -1,0 +1,64 @@
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FIFA Nations Draft</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero__media" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="eyebrow">FIFA Nations Draft</p>
+          <h1>Рандомайзер сборных</h1>
+          <div class="hero__actions">
+            <button class="primary-action" id="rollButton" type="button">
+              Сгенерировать турнир
+            </button>
+            <button class="icon-action" id="shuffleOnlyButton" type="button" title="Перемешать только сетку" aria-label="Перемешать только сетку">
+              ↻
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="control-band">
+        <div class="spotlight">
+          <span class="spotlight__label">Играй за</span>
+          <strong id="yourTeam">-</strong>
+          <small id="yourTeamMeta">Нажми генерацию</small>
+        </div>
+        <div class="spotlight">
+          <span class="spotlight__label">Прогноз финала</span>
+          <strong id="finalScore">-</strong>
+          <small id="finalTeams">Сетка еще пустая</small>
+        </div>
+        <div class="spotlight spotlight--winner">
+          <span class="spotlight__label">Победит турнир</span>
+          <strong id="winnerTeam">-</strong>
+          <small id="winnerChance">-</small>
+        </div>
+      </section>
+
+      <section class="tournament-layout">
+        <aside class="team-panel">
+          <div class="panel-head">
+            <h2>Сборные</h2>
+            <span id="seedLabel">16 команд</span>
+          </div>
+          <div class="team-grid" id="teamGrid"></div>
+        </aside>
+
+        <section class="bracket-stage" aria-label="Турнирная сетка">
+          <div class="bracket-bg" aria-hidden="true"></div>
+          <div class="bracket" id="bracket"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
